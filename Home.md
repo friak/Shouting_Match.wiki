@@ -14,7 +14,7 @@ Keyboard Debug:
 * <- + ^ = A + W
 * <- + v = A + S
 
-Joystick click = Shift
+* Joystick click = Shift
 
 Command/character animation list:
 
