@@ -1,9 +1,9 @@
 Welcome to the Shouting_Match wiki!
 
 Keyboard Debug:
-* shout1 = E
-* shout2 = R
-* shout3 = T
+* Shout1 = E
+* Shout2 = R
+* Shout3 = T
 
 * -> = D
 * ^ = W
