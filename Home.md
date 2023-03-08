@@ -38,6 +38,9 @@ Keyboard Debug:
 Command/character animation list:
 
 1. Idle
+1. Injured standing
+1. Injured crouching
+1. Knocked out
 1. Taunt/Animation on Ready: joystick click
 1. Forward walk animation: ->
 1. Jump: ^
