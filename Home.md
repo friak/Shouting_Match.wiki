@@ -8,7 +8,7 @@ Command/character animation list:
 4. Jump: ^
 5. Jump forward: -> + ^
 6. Jump backward: <- + ^
-7. Crouch: v and -> + v
+7. Crouch: v or -> + v
 8. Block: <-
 9. Crouch block: <- + v
 
