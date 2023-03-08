@@ -1,5 +1,21 @@
 Welcome to the Shouting_Match wiki!
 
+Keyboard Debug:
+shout1 = E
+shout2 = R
+shout3 = T
+
+-> = D
+^ = W
+<- = A
+v = S
+-> + ^ = D + W
+-> + v = D + S
+<- + ^ = A + W
+<- + v = A + S
+
+Joystick click = Shift
+
 Command/character animation list:
 
 1. Idle
