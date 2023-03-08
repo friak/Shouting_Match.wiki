@@ -1,5 +1,22 @@
 Welcome to the Shouting_Match wiki!
 
+Hex Colors:
+
+> Temp Home Screen Background
+> 7A67A5
+
+> Temp Tutorial Bacground
+> FFE583
+
+> Shadow
+> 41277F 
+
+> Buttons/UI
+> FFDB4E
+
+***
+
+
 Keyboard Debug:
 * Shout1 = E
 * Shout2 = R
@@ -14,7 +31,9 @@ Keyboard Debug:
 * <- + ^ = A + W
 * <- + v = A + S
 
-* Joystick click = Shift
+> Joystick click = Shift
+
+***
 
 Command/character animation list:
 
