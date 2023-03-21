@@ -37,10 +37,20 @@ Controller test
 Figma Mockup
 <link>
 
-Sprite Assets
+### Sprite Assets
+
 Logo
-UI
-Placeholder sprites
+
+[[https://github.com/friak/Shouting_Match/blob/main/Sprite%20Assets/shouting%20match%20logo.png|width=500px]]
+
+
+
+UI Elements
+
+Placeholder Sprites
+
+[[https://github.com/friak/Shouting_Match/blob/main/Sprite%20Assets/placeholder%20sprite%20sheet.png|width=500px]]
+
 
 Current unity build
 <video>
