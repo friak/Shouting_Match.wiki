@@ -37,6 +37,11 @@ Controller test
 Figma Mockup
 <link>
 
+Sprite Assets
+Logo
+UI
+Placeholder sprites
+
 Current unity build
 <video>
 
