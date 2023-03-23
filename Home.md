@@ -20,37 +20,35 @@ The fighting game community is known to be highly expressive and vocal during pl
 
 ## Documentation
 
+Storyboarding
+
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/storyboard_2.png|height=300px]]
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/brainstorming.jpg|height=300px]]
+
+[Figma Mockup](https://www.figma.com/proto/0puta7ok9uwwqADPNmBnMH/Untitled?node-id=1-3&scaling=contain&page-id=0%3A1&starting-point-node-id=1%3A3&show-proto-sidebar=1)
+
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/Figma.png|width=800px]]
+
 ### Arduino Controls
 
-Circuit schematics via KiCad
-<image>
+Circuit
 
-Bespoke controls created in Fusion360 and printed from white PLA filament on and Ender3 desktop 3D printer
-<image>
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/circuit.jpg|width=500px]]
+
+Bespoke controls created in Fusion360 
+
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/fusion360.png|width=800px]]
+
+Printed from white PLA filament on and Ender3 desktop 3D printer
+
+[[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/controllers.jpg|width=800px]]
+
 
 Controller test
 <video>
 
 
 ### Unity Mock up
-
-Figma Mockup
-<link>
-
-### Sprite Assets
-
-Logo
-
-[[https://github.com/friak/Shouting_Match/blob/main/Sprite%20Assets/shouting%20match%20logo.png|width=500px]]
-
-
-
-UI Elements
-
-Placeholder Sprites
-
-[[https://github.com/friak/Shouting_Match/blob/main/Sprite%20Assets/placeholder%20sprite%20sheet.png|width=500px]]
-
 
 Current unity build
 <video>
