@@ -29,7 +29,7 @@ The fighting game community is known to be highly expressive and vocal during pl
 
 [[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/Figma.png|width=800px]]
 
-[Unity Mock Up](https://friak.itch.io/shouting-match)
+[Unity Build on Itchi.io](https://friak.itch.io/shouting-match)
 
 [[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/unity%20scene.jpg|width=700px]]
 
