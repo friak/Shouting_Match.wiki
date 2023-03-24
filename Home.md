@@ -18,7 +18,7 @@ Shouting Match is an exploration in deconstructing expressive, vocal culture in 
 
 ## Documentation
 
-### Storyboarding
+### Storyboarding and Prototypes
 
 [[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/storyboard_2.png|height=300px]]
 [[https://github.com/friak/Shouting_Match/blob/main/Git%20Wiki%20Assets/brainstorming.jpg|height=300px]]
